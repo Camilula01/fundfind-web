@@ -22,5 +22,5 @@
 ## Run Locally
 1. Clone the repository:
    ```bash
-   git clone [https://github.com/Camilula01/fundfind-web.git](https://github.com/Camilula01/fundfind-web.git)
+   git clone https://github.com/Camilula01/fundfind-web.git
    cd fundfind-web
