@@ -1,23 +1,26 @@
-# FundFind Web — AWS Amplify Edition
+# FundFind Web — Connecting Donors with Verified Foundations in Jalisco
 
-**FundFind** connects donors and volunteers with verified civil associations and foundations across **Guadalajara and Zapopan, Jalisco, Mexico**, supporting monetary donations, in-kind goods, and volunteering with instant PDF receipts and interactive location maps.
+**Category:** `#social-good`  
+**Live App (AWS Amplify):** https://fundfind-web.amplify.app/  
+**GitHub Repository:** https://github.com/Camilula01/fundfind-web.git  
 
-- **Live App (AWS Amplify):** https://fundfind-web.amplify.app/
-- **Repository:** https://github.com/Camilula01/fundfind-web.git
+## Overview
+**FundFind** is a responsive web application built with React, Vite, Tailwind CSS, and deployed on **AWS Amplify Hosting** (Free Tier). Designed for the Guadalajara and Zapopan metropolitan area in Jalisco, Mexico, FundFind bridges the trust gap between everyday donors/volunteers and legally registered civil associations across three support channels: **monetary donations, in-kind supplies, and hands-on volunteering**.
 
 ## Key Features
-- **Dual-Role Onboarding & Authentication:** Dynamic sign-up and login for **Donors** and **Verified Foundations** (with 12–13 character RFC validation and password rules).
-- **Verified Foundation Directory:** Filter campaigns in Guadalajara and Zapopan by support category (monetary, in-kind items, volunteering).
-- **Interactive Location Maps:** Embedded OpenStreetMap views for physical drop-off centers and foundation offices.
-- **Instant PDF Receipts:** Client-side receipt generation using `jsPDF` upon completing a donation.
-- **AWS Agent Toolkit Integration:** Configured with the official `aws/agent-toolkit-for-aws@aws-amplify` skill (`.agents/skills/aws-amplify`).
+- **Dual-Role Authentication & Onboarding:** Dynamic registration and sign-in for **Donors** and **Verified Foundations**, enforcing 12–13 character Mexican tax ID (RFC) validation and strong password rules.
+- **Verified Foundation Directory & Filters:** Browse and filter active social campaigns in Guadalajara and Zapopan by cause and support type.
+- **Interactive Location Maps:** Embedded OpenStreetMap views so donors can verify exact drop-off centers and organizational offices.
+- **Instant PDF Donation Receipts:** Client-side receipt generation powered by `jsPDF` immediately after completing a contribution.
+- **AWS Agent Toolkit Integration:** Built using the official `aws/agent-toolkit-for-aws@aws-amplify` skill installed in the workspace (`.agents/skills/aws-amplify`).
 
 ## Tech Stack
-- **Frontend:** React, Vite, Tailwind CSS, Lucide React
-- **PDF Generation:** jsPDF
-- **Hosting & CI/CD:** AWS Amplify Hosting
+- **Frontend:** React 18, Vite, Tailwind CSS, Lucide Icons
+- **Document Generation:** jsPDF
+- **Cloud Hosting & CI/CD:** AWS Amplify Hosting (Free Tier)
 
-## Local Setup
-```bash
-npm install
-npm run dev
+## Run Locally
+1. Clone the repository:
+   ```bash
+   git clone [https://github.com/Camilula01/fundfind-web.git](https://github.com/Camilula01/fundfind-web.git)
+   cd fundfind-web
