@@ -24,3 +24,15 @@
    ```bash
    git clone https://github.com/Camilula01/fundfind-web.git
    cd fundfind-web
+2. Install dependencies:
+   ```bash
+   npm install
+3. Start the development server:
+    ```bash
+    npm run dev
+4. Open http://localhost:5173 in your browser.
+
+Team
+Camila González Cañedo
+Carlos Alberto Serna Vargas
+Jorshua Kalep Guerrero Robles
