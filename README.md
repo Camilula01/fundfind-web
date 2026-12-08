@@ -32,7 +32,7 @@
     npm run dev
 4. Open http://localhost:5173 in your browser.
 
-Team
-Camila González Cañedo
-Carlos Alberto Serna Vargas
+Team:
+Camila González Cañedo,
+Carlos Alberto Serna Vargas,
 Jorshua Kalep Guerrero Robles
