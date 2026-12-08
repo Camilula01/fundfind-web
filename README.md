@@ -1,16 +1,23 @@
-# React + Vite
+# FundFind Web — AWS Amplify Edition
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+**FundFind** connects donors and volunteers with verified civil associations and foundations across **Guadalajara and Zapopan, Jalisco, Mexico**, supporting monetary donations, in-kind goods, and volunteering with instant PDF receipts and interactive location maps.
 
-Currently, two official plugins are available:
+- **Live App (AWS Amplify):** https://fundfind-web.amplify.app/
+- **Repository:** https://github.com/Camilula01/fundfind-web.git
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Key Features
+- **Dual-Role Onboarding & Authentication:** Dynamic sign-up and login for **Donors** and **Verified Foundations** (with 12–13 character RFC validation and password rules).
+- **Verified Foundation Directory:** Filter campaigns in Guadalajara and Zapopan by support category (monetary, in-kind items, volunteering).
+- **Interactive Location Maps:** Embedded OpenStreetMap views for physical drop-off centers and foundation offices.
+- **Instant PDF Receipts:** Client-side receipt generation using `jsPDF` upon completing a donation.
+- **AWS Agent Toolkit Integration:** Configured with the official `aws/agent-toolkit-for-aws@aws-amplify` skill (`.agents/skills/aws-amplify`).
 
-## React Compiler
+## Tech Stack
+- **Frontend:** React, Vite, Tailwind CSS, Lucide React
+- **PDF Generation:** jsPDF
+- **Hosting & CI/CD:** AWS Amplify Hosting
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the Oxlint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+## Local Setup
+```bash
+npm install
+npm run dev
